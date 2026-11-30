@@ -1,0 +1,5 @@
+mcp==2.3.0
+ezdxf==1.4.5
+matplotlib==3.11.2
+pymupdf==2.2
+numpy
