@@ -22,7 +22,7 @@ It lets Claude open, query, edit, render and save CAD drawings without AutoCAD r
 
 ## Install
 ```bash
-git clone https://github.com/<owner>/cad-mcp.git
+git clone https://github.com/Karlo11111/cad-mcp.git
 cd cad-mcp
 ./setup.sh
 ```
